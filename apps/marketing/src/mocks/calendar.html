@@ -1,0 +1,39 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="mock.css"><style>
+.cal { display: grid; grid-template-columns: 44px repeat(4, 1fr); overflow: hidden; background: var(--ss-color-surface); }
+.col { position: relative; border-left: 1px solid var(--ss-color-border); }
+.head { height: 44px; display: flex; gap: 8px; align-items: center; padding: 0 10px; border-bottom: 1px solid var(--ss-color-border); font-weight: 600; }
+.av { width: 24px; height: 24px; border-radius: 50%; }
+.times div { height: 50px; font-size: 10px; color: var(--ss-color-text-muted); padding: 2px 6px; border-bottom: 1px dashed var(--ss-color-border); }
+.slots { position: absolute; inset: 44px 0 0 0; background: repeating-linear-gradient(to bottom, transparent 0 49px, var(--ss-color-border) 49px 50px); }
+.b { position: absolute; z-index: 2; left: 5px; right: 5px; border-radius: 7px; padding: 5px 7px; font-size: 11px; line-height: 1.3; border-left: 4px solid; }
+.b strong { display: block; font-size: 11.5px; }
+.p { background: var(--ss-primary-1); border-color: var(--ss-primary-6); }
+.s { background: var(--ss-secondary-1); border-color: var(--ss-secondary-6); }
+.a { background: var(--ss-accent-1); border-color: var(--ss-accent-6); }
+.g { background: var(--ss-success-1); border-color: var(--ss-success-6); }
+.proc { background: repeating-linear-gradient(135deg, var(--ss-primary-0) 0 6px, var(--ss-primary-1) 6px 12px); border-color: var(--ss-primary-3); color: var(--ss-color-text-muted); }
+.now { position: absolute; z-index: 1; left: 0; right: 0; top: 214px; height: 2px; background: var(--ss-danger-6); }
+</style></head><body><div class="app"><div class="rail"><span class="logo"></span><i class="on"></i><i></i><i></i><i></i><i></i></div>
+<div class="main"><div class="top"><h1>Calendar</h1><span class="pill">Indiranagar branch</span><span class="pill">Tue, 15 Dec</span><span class="sp"></span><span class="pill">Day</span><span class="pill brand">+ New booking</span></div>
+<div class="cal">
+<div class="times" style="padding-top:44px"><div>9:00</div><div>10:00</div><div>11:00</div><div>12:00</div><div>13:00</div><div>14:00</div><div>15:00</div><div>16:00</div></div>
+<div class="col"><div class="head"><span class="av" style="background:var(--ss-primary-4)"></span>Anika</div><div class="slots">
+<div class="b p" style="top:4px;height:66px"><strong>Root colour</strong>Meera K. · 9:00</div>
+<div class="b proc" style="top:74px;height:42px">Processing · 35 min</div>
+<div class="b s" style="top:120px;height:44px"><strong>Blow-dry</strong>Rhea S.</div>
+<div class="b a" style="top:220px;height:70px"><strong>Balayage</strong>Zara P. · deposit paid</div></div></div>
+<div class="col"><div class="head"><span class="av" style="background:var(--ss-secondary-4)"></span>Dev</div><div class="slots">
+<div class="b s" style="top:30px;height:46px"><strong>Men’s cut</strong>Arjun M.</div>
+<div class="b g" style="top:110px;height:90px"><strong>Keratin treatment</strong>Priya D. · room 2</div>
+<div class="b p" style="top:260px;height:46px"><strong>Beard trim</strong>Walk-in</div></div></div>
+<div class="col"><div class="head"><span class="av" style="background:var(--ss-accent-4)"></span>Lina</div><div class="slots">
+<div class="b a" style="top:4px;height:96px"><strong>Signature facial</strong>Sana T. · room 1</div>
+<div class="b g" style="top:160px;height:70px"><strong>Couples massage</strong>The Kapoors · room 3</div>
+<div class="b s" style="top:300px;height:48px"><strong>Brow shaping</strong>Ishita V.</div></div></div>
+<div class="col"><div class="head"><span class="av" style="background:var(--ss-success-4)"></span>Rohan</div><div class="slots">
+<div class="b g" style="top:56px;height:46px"><strong>Gel manicure</strong>Kavya R.</div>
+<div class="b p" style="top:130px;height:60px"><strong>Pedicure spa</strong>Nisha B.</div>
+<div class="b g" style="top:160px;height:70px;left:50%;opacity:.0"></div>
+<div class="b a" style="top:236px;height:44px"><strong>Nail art</strong>Tara L.</div></div></div>
+<div class="now"></div>
+</div></div></div></body></html>

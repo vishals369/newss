@@ -1,0 +1,18 @@
+@import '../css/generated/tokens.css';
+* { box-sizing: border-box; margin: 0; }
+html { color-scheme: light; }
+body { width: 800px; height: 500px; overflow: hidden; font: 13px/1.4 var(--ss-font-family); color: var(--ss-color-text); background: var(--ss-color-bg); }
+body.phone { width: 360px; height: 640px; }
+.app { display: grid; grid-template-columns: 56px 1fr; height: 100%; }
+.rail { background: var(--ss-primary-9); display: grid; align-content: start; gap: 14px; padding: 14px 0; justify-items: center; }
+.rail i { width: 26px; height: 26px; border-radius: 8px; background: var(--ss-primary-7); display: block; }
+.rail i.on { background: var(--ss-accent-4); }
+.rail .logo { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, var(--ss-primary-5), var(--ss-primary-8)); }
+.main { display: grid; grid-template-rows: 48px 1fr; min-width: 0; }
+.top { display: flex; align-items: center; gap: 10px; padding: 0 16px; border-bottom: 1px solid var(--ss-color-border); background: var(--ss-color-surface); }
+.top h1 { font: 600 15px var(--ss-font-family); }
+.top .sp { flex: 1; }
+.pill { padding: 3px 10px; border-radius: 99px; background: var(--ss-color-surface-2); font-size: 11px; color: var(--ss-color-text-muted); }
+.pill.brand { background: var(--ss-color-action); color: var(--ss-color-on-action); }
+.muted { color: var(--ss-color-text-muted); }
+.card { background: var(--ss-color-surface); border: 1px solid var(--ss-color-border); border-radius: 10px; }

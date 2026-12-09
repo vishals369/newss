@@ -1,0 +1,87 @@
+# SpalonSoft marketing site: www.spalonsoft.com (cPanel public_html)
+# Needs mod_rewrite, mod_headers, mod_expires and mod_deflate (mod_brotli if available).
+# build/serve.ts reads the "Header always set" lines below so local tests use the same headers.
+
+Options -Indexes -MultiViews
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+AddDefaultCharset utf-8
+AddType application/manifest+json .webmanifest
+AddType image/avif .avif
+AddType image/webp .webp
+AddType application/speculationrules+json .json-speculation
+<Files "speculation-rules.json">
+  ForceType application/speculationrules+json
+</Files>
+<Files "asset-manifest.json">
+  Require all denied
+</Files>
+
+# ---------------------------------------------------------------- Redirects
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # 1. HTTPS
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+  RewriteRule ^ https://www.spalonsoft.com%{REQUEST_URI} [R=301,L]
+
+  # 2. Canonical host (apex and any other alias -> www)
+  RewriteCond %{HTTP_HOST} !^www\.spalonsoft\.com$ [NC]
+  RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1)(:\d+)?$ [NC]
+  RewriteRule ^ https://www.spalonsoft.com%{REQUEST_URI} [R=301,L]
+
+  # 3. Clean URLs: /page/index.html -> /page/
+  RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
+  RewriteRule ^(.*/)?index\.html$ /$1 [R=301,L,NE]
+
+  # 4. Trailing slash for directories that hold a page: /pricing -> /pricing/
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME}/index.html -f
+  RewriteRule ^(.+[^/])$ /$1/ [R=301,L]
+</IfModule>
+
+# ---------------------------------------------------------------- Security headers
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=63072000; includeSubDomains; preload"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://api.spalonsoft.com; form-action 'self' https://api.spalonsoft.com; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; manifest-src 'self'; upgrade-insecure-requests"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "accelerometer=(), autoplay=(), camera=(), display-capture=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), usb=(), interest-cohort=(), browsing-topics=()"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  Header always set Cross-Origin-Resource-Policy "same-origin"
+  Header always set Speculation-Rules "\"/speculation-rules.json\""
+  Header always unset X-Powered-By
+  Header unset ETag
+</IfModule>
+FileETag None
+
+# ---------------------------------------------------------------- Caching
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 1 hour"
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType application/xml "access plus 1 hour"
+  ExpiresByType image/png "access plus 1 day"
+</IfModule>
+<IfModule mod_headers.c>
+  # Content-hashed files (name.0123456789.ext) never change: cache for a year.
+  <FilesMatch "\.[0-9a-z]{8,10}\.(css|js|svg|png|webp|avif|woff2)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  <FilesMatch "^(sitemap\.xml|robots\.txt|speculation-rules\.json)$">
+    Header set Cache-Control "public, max-age=3600"
+  </FilesMatch>
+</IfModule>
+
+# ---------------------------------------------------------------- Compression
+<IfModule mod_brotli.c>
+  AddOutputFilterByType BROTLI_COMPRESS text/html text/css text/plain text/xml application/xml application/javascript text/javascript application/json application/ld+json image/svg+xml application/speculationrules+json
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/xml application/javascript text/javascript application/json application/ld+json image/svg+xml application/speculationrules+json
+</IfModule>

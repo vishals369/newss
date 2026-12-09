@@ -1,0 +1,28 @@
+/* Content the owner must replace before launch. `bun run build --release` fails while any remain. */
+[data-placeholder] {
+  position: relative;
+  outline: 2px dashed var(--ss-color-warning);
+  outline-offset: 4px;
+}
+[data-placeholder]::before {
+  content: 'Placeholder: ' attr(data-placeholder);
+  position: absolute;
+  inset-block-start: -0.9rem;
+  inset-inline-start: 0.5rem;
+  padding: 0 0.4rem;
+  background: var(--ss-color-bg);
+  color: var(--ss-color-warning);
+  font-size: var(--ss-font-size-xs);
+  font-weight: 700;
+  font-family: var(--ss-font-family);
+}
+.placeholder-box {
+  display: grid;
+  place-items: center;
+  min-block-size: 8rem;
+  padding: var(--ss-space-lg);
+  border-radius: var(--ss-radius-md);
+  background: var(--ss-color-surface-2);
+  color: var(--ss-color-text-muted);
+  text-align: center;
+}

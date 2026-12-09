@@ -1,0 +1,28 @@
+.consent {
+  position: fixed;
+  inset: auto var(--ss-space-md) var(--ss-space-md);
+  z-index: 60;
+  display: grid;
+  gap: var(--ss-space-sm);
+  max-inline-size: 40rem;
+  margin-inline: auto;
+  padding: var(--ss-space-lg);
+  border: 1px solid var(--ss-color-border-strong);
+  border-radius: var(--ss-radius-lg);
+  background: var(--ss-color-surface);
+  box-shadow: var(--ss-shadow-xl);
+  & h2 { font-size: var(--ss-font-size-lg); }
+  & p { font-size: var(--ss-font-size-sm); color: var(--ss-color-text-muted); }
+}
+dialog {
+  max-inline-size: min(36rem, 100% - 2rem);
+  padding: var(--ss-space-xl);
+  border: 1px solid var(--ss-color-border);
+  border-radius: var(--ss-radius-lg);
+  background: var(--ss-color-surface);
+  color: var(--ss-color-text);
+  box-shadow: var(--ss-shadow-xl);
+  &::backdrop { background: oklch(0% 0 0 / 0.45); backdrop-filter: blur(2px); }
+  & form { display: grid; gap: var(--ss-space-md); }
+}
+html:has(dialog[open]:modal) { overflow: hidden; }

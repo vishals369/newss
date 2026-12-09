@@ -1,0 +1,37 @@
+.pricing-controls { display: flex; flex-wrap: wrap; gap: var(--ss-space-md); justify-content: center; align-items: center; margin-block-end: var(--ss-space-xl); }
+.segmented {
+  display: inline-flex;
+  padding: 0.25rem;
+  border: 1px solid var(--ss-color-border);
+  border-radius: 999px;
+  background: var(--ss-color-surface);
+  & legend { position: absolute; clip-path: inset(50%); }
+  & label { position: relative; padding: var(--ss-space-xs) var(--ss-space-md); border-radius: 999px; cursor: pointer; font-weight: 600; }
+  & input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+  & label:has(input:checked) { background: var(--ss-color-action); color: var(--ss-color-on-action); }
+  & label:has(input:focus-visible) { outline: 3px solid var(--ss-color-focus); outline-offset: 2px; }
+  & .badge { margin-inline-start: 0.35rem; }
+}
+.currency-picker { display: inline-flex; gap: var(--ss-space-xs); align-items: center; }
+.currency-picker select { padding: var(--ss-space-xs) var(--ss-space-sm); border-radius: var(--ss-radius-sm); border: 1px solid var(--ss-color-border-strong); background: var(--ss-color-surface); }
+
+.plans { display: grid; gap: var(--ss-space-lg); grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); align-items: stretch; }
+.plan {
+  display: grid;
+  grid-template-rows: auto auto auto 1fr auto;
+  gap: var(--ss-space-md);
+  padding: var(--ss-space-xl) var(--ss-space-lg);
+  border: 1px solid var(--ss-color-border);
+  border-radius: var(--ss-radius-lg);
+  background: var(--ss-color-surface);
+  &.is-featured { border: 2px solid var(--ss-color-action); box-shadow: var(--ss-shadow-lg); }
+  & h3 { font-size: var(--ss-font-size-h3); }
+}
+.plan__price { display: grid; gap: 0.15rem; }
+.plan__amount { font-family: var(--ss-font-family-heading); font-size: var(--ss-font-size-h2); font-weight: 700; line-height: 1; }
+.plan__unit { color: var(--ss-color-text-muted); font-size: var(--ss-font-size-sm); }
+/* Monthly/annual without JS: the radio state drives visibility through :has(). */
+.price-annual { display: none; }
+.pricing:has(#billing-annual:checked) .price-annual { display: grid; }
+.pricing:has(#billing-annual:checked) .price-monthly { display: none; }
+.pricing-note { text-align: center; color: var(--ss-color-text-muted); font-size: var(--ss-font-size-sm); margin-block-start: var(--ss-space-lg); }

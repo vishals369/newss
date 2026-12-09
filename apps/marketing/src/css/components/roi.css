@@ -1,0 +1,20 @@
+.roi {
+  display: grid;
+  gap: var(--ss-space-xl);
+  padding: clamp(var(--ss-space-lg), 4vw, var(--ss-space-2xl));
+  border-radius: var(--ss-radius-xl);
+  background: var(--ss-color-surface);
+  border: 1px solid var(--ss-color-border);
+  @media (width >= 60rem) { grid-template-columns: 1fr 1fr; }
+}
+.roi__inputs { display: grid; gap: var(--ss-space-md); }
+.roi__result {
+  display: grid;
+  gap: var(--ss-space-sm);
+  align-content: center;
+  padding: var(--ss-space-xl);
+  border-radius: var(--ss-radius-lg);
+  background: var(--ss-color-surface-brand);
+}
+.roi__figure { font-family: var(--ss-font-family-heading); font-size: var(--ss-font-size-display); font-weight: 700; line-height: 1; color: var(--ss-color-link); }
+.roi dialog { max-inline-size: 36rem; }

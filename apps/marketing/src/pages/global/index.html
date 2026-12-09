@@ -1,0 +1,56 @@
+<script type="application/json" data-page>
+{
+  "path": "/global/",
+  "title": "Global: countries, taxes, languages and payments",
+  "description": "SpalonSoft adapts to each country through data: tax systems like India GST, VAT and sales tax, currencies, languages including right-to-left, and local payment providers.",
+  "label": "Global",
+  "eyebrow": "Global",
+  "priority": 0.8,
+  "breadcrumbs": [{ "name": "Home", "path": "/" }, { "name": "Global", "path": "/global/" }]
+}
+</script>
+<section class="hero hero--page">
+  <div class="container hero__inner">
+    <div class="hero__copy">
+      <!-- @breadcrumbs -->
+      <p class="eyebrow">Global</p>
+      <h1>One platform that speaks your country’s language, tax and currency</h1>
+      <p class="hero__lead">SpalonSoft’s Global Business Engine keeps country rules as data: tax systems, currencies, languages, phone and address formats, holidays, invoice rules and payment providers. Your branches can each follow their own country’s rules.</p>
+    </div>
+  </div>
+</section>
+<section class="section" aria-labelledby="tax-title">
+  <div class="container">
+    <div class="section-head"><h2 id="tax-title">Taxes</h2><p>A rule-based tax engine, versioned by effective date, with inclusive or exclusive pricing, compound taxes, exemptions and per-line or per-invoice rounding.</p></div>
+    <div class="table-wrap"><table class="data-table">
+      <caption class="visually-hidden">Tax systems</caption>
+      <thead><tr><th scope="col">Region</th><th scope="col">What SpalonSoft handles</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">India</th><td>GST with CGST and SGST (intra-state) or IGST (inter-state) from place of supply, SAC and HSN codes, GSTIN validation, B2B and B2C invoices, GSTR-1 and GSTR-3B exports, e-invoicing (IRN and QR) for businesses above the threshold</td></tr>
+        <tr><th scope="row">EU and UK</th><td>VAT standard and reduced rates, VAT number validation, VAT-compliant invoice fields</td></tr>
+        <tr><th scope="row">Gulf</th><td>UAE VAT and Saudi VAT with a ZATCA e-invoicing adapter</td></tr>
+        <tr><th scope="row">Australia, New Zealand, Singapore</th><td>GST</td></tr>
+        <tr><th scope="row">Canada</th><td>GST, HST and PST</td></tr>
+        <tr><th scope="row">United States</th><td>Jurisdiction-based sales tax, with services and products taxed separately, through a rate-provider adapter</td></tr>
+      </tbody>
+    </table></div>
+    <p class="small text-muted mt-lg">Invoice numbers are gap-free per branch and fiscal year. Issued invoices are never edited; corrections use credit notes.</p>
+  </div>
+</section>
+<section class="section section--tint" aria-labelledby="money-title">
+  <div class="container grid grid--wide">
+    <article class="card"><span class="card__icon"><!-- @icon card --></span><h2 id="money-title" class="h3">Currencies</h2><p>Every amount is stored in the currency’s smallest unit with its ISO 4217 code, so nothing is lost to rounding. Cash rounding rules per country, and reports convert to your base currency with daily exchange rates.</p></article>
+    <article class="card"><span class="card__icon"><!-- @icon globe --></span><h2 class="h3">Languages</h2><p>English, Hindi, Arabic (right-to-left), Spanish, French, German, Portuguese and more as data. Rename any term to match your salon’s vocabulary, and message each client in their own language.</p></article>
+    <article class="card"><span class="card__icon"><!-- @icon calendar --></span><h2 class="h3">Time zones and holidays</h2><p>Every branch has its own time zone and public holiday calendar. Booking maths runs in the branch’s local time.</p></article>
+    <article class="card"><span class="card__icon"><!-- @icon pos --></span><h2 class="h3">Payments</h2><p>Razorpay and PhonePe at launch, and Google Pay through UPI in India. Providers are adapters, so gateways for other countries plug in without changing your workflows.</p></article>
+  </div>
+</section>
+<section class="section" aria-labelledby="countries-title">
+  <div class="container">
+    <div class="section-head"><h2 id="countries-title">Countries at launch</h2></div>
+    <div class="placeholder-box" data-placeholder="launch country list">
+      <p>List the countries you support at launch, with tax, currency, language and payment provider for each.</p>
+    </div>
+  </div>
+</section>
+<!-- @include cta-band -->

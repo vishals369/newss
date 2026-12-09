@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="mock.css"><style>
+.body { padding: 14px; display: grid; gap: 10px; }
+.sum { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.sum .card { padding: 10px 12px; } .sum b { display: block; font-size: 18px; }
+.act { display: grid; grid-template-columns: 34px 1fr auto auto; gap: 12px; align-items: center; padding: 10px 12px; }
+.rank { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; background: var(--ss-color-action-subtle); color: var(--ss-color-on-action-subtle); }
+.act b { display: block; font-size: 13px; } .act small { color: var(--ss-color-text-muted); font-size: 11.5px; }
+.val { font-weight: 700; color: var(--ss-success-7); text-align: right; } .val small { display: block; font-weight: 400; }
+.go { padding: 6px 12px; border-radius: 99px; background: var(--ss-color-action); color: var(--ss-color-on-action); font-weight: 600; font-size: 12px; }
+.tag { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--ss-color-link); }
+</style></head><body><div class="app"><div class="rail"><span class="logo"></span><i></i><i></i><i class="on"></i><i></i><i></i></div>
+<div class="main"><div class="top"><h1>Action Board</h1><span class="pill">All branches</span><span class="pill">Today</span><span class="sp"></span><span class="pill">8 actions</span></div>
+<div class="body">
+<div class="sum"><div class="card"><span class="muted">Open slots today</span><b>14</b></div><div class="card"><span class="muted">Clients due to rebook</span><b>37</b></div><div class="card"><span class="muted">Estimated value of actions</span><b>₹48,600</b></div></div>
+<div class="card act"><span class="rank">1</span><div><span class="tag">Utilisation</span><b>Fill 6 open colour slots this afternoon</b><small>Offer to 22 clients due for colour who like weekday afternoons</small></div><div class="val">₹16,800<small>estimated</small></div><span class="go">Send offer</span></div>
+<div class="card act"><span class="rank">2</span><div><span class="tag">Rebooking</span><b>Rebook 37 clients past their usual visit</b><small>Average gap 6 weeks; last visit over 8 weeks ago</small></div><div class="val">₹12,400<small>estimated</small></div><span class="go">Message</span></div>
+<div class="card act"><span class="rank">3</span><div><span class="tag">Revenue leakage</span><b>Collect 4 unpaid balances</b><small>Dues from completed services, oldest 12 days</small></div><div class="val">₹9,150<small>owed</small></div><span class="go">Send link</span></div>
+<div class="card act"><span class="rank">4</span><div><span class="tag">Churn risk</span><b>Check in with 5 regulars who have gone quiet</b><small>Monthly visitors with no booking for 10 weeks</small></div><div class="val">₹6,500<small>estimated</small></div><span class="go">Review</span></div>
+<div class="card act"><span class="rank">5</span><div><span class="tag">Operations</span><b>Reorder repair shampoo at Koramangala</b><small>3 left; sells 5 a week</small></div><div class="val">₹3,750<small>at risk</small></div><span class="go">Create PO</span></div>
+</div></div></div></body></html>
