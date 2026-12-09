@@ -1,0 +1,20 @@
+<section class="consent" id="consent-banner" aria-labelledby="consent-title" hidden>
+  <h2 id="consent-title">Cookies on SpalonSoft</h2>
+  <p>We use necessary cookies to make this site work. With your permission we would also like to use analytics cookies to understand how the site is used. Read our <a href="/legal/cookies/">cookie policy</a>.</p>
+  <div class="cluster">
+    <button class="btn btn--sm" type="button" data-consent="accept">Accept analytics</button>
+    <button class="btn btn--secondary btn--sm" type="button" data-consent="reject">Necessary only</button>
+    <button class="btn btn--ghost btn--sm" type="button" data-consent-open>Settings</button>
+  </div>
+</section>
+<dialog id="consent-dialog" aria-labelledby="consent-dialog-title">
+  <form method="dialog">
+    <h2 id="consent-dialog-title">Cookie settings</h2>
+    <label class="check"><input type="checkbox" checked disabled> <span><strong>Necessary</strong><br><span class="small text-muted">Needed for the site to work and to remember these choices. Always on.</span></span></label>
+    <label class="check"><input type="checkbox" name="analytics" id="consent-analytics"> <span><strong>Analytics</strong><br><span class="small text-muted">Helps us understand which pages are useful. Off until you turn it on.</span></span></label>
+    <div class="cluster">
+      <button class="btn btn--sm" value="save">Save choices</button>
+      <button class="btn btn--ghost btn--sm" value="cancel" formnovalidate>Cancel</button>
+    </div>
+  </form>
+</dialog>

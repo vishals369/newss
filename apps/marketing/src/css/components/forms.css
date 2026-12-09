@@ -1,0 +1,31 @@
+.form { display: grid; gap: var(--ss-space-md); }
+.form__row { display: grid; gap: var(--ss-space-md); @media (width >= 40rem) { grid-template-columns: 1fr 1fr; } }
+.field { display: grid; gap: 0.35rem; align-content: start; }
+.field label, .field .label { font-weight: 650; }
+.field .hint { font-size: var(--ss-font-size-sm); color: var(--ss-color-text-muted); }
+.field .optional { font-weight: 400; color: var(--ss-color-text-muted); }
+.field input:not([type='checkbox'], [type='radio'], [type='range']), .field select, .field textarea, .field-input {
+  inline-size: 100%;
+  min-block-size: 2.75rem;
+  padding: var(--ss-space-xs) var(--ss-space-sm);
+  border: 1px solid var(--ss-color-border-strong);
+  border-radius: var(--ss-radius-sm);
+  background: var(--ss-color-surface);
+  color: var(--ss-color-text);
+  font-size: var(--ss-font-size-md);
+}
+.field textarea { min-block-size: 7rem; resize: vertical; }
+.field input[type='range'] { inline-size: 100%; }
+.field:has([aria-invalid='true']) :is(input, select, textarea) { border-color: var(--ss-color-danger); border-width: 2px; }
+.field .error { color: var(--ss-color-danger); font-size: var(--ss-font-size-sm); font-weight: 600; }
+.field .error:empty { display: none; }
+.check { display: grid; grid-template-columns: auto 1fr; gap: var(--ss-space-sm); align-items: start; }
+.check input { inline-size: 1.25rem; block-size: 1.25rem; margin-block-start: 0.2rem; }
+/* Honeypot: off-screen for people, still in the DOM for bots. */
+.hp { position: absolute; inset-inline-start: -100vw; inline-size: 1px; block-size: 1px; overflow: hidden; }
+.form-status { padding: var(--ss-space-md); border-radius: var(--ss-radius-md); border: 1px solid var(--ss-color-border); }
+.form-status:empty { display: none; }
+.form-status[data-kind='error'] { border-color: var(--ss-color-danger); color: var(--ss-color-danger); }
+.form-status[data-kind='success'] { border-color: var(--ss-color-success); }
+.error-summary { padding: var(--ss-space-md); border: 2px solid var(--ss-color-danger); border-radius: var(--ss-radius-md); & h2 { font-size: var(--ss-font-size-lg); } }
+.form-card { padding: clamp(var(--ss-space-lg), 4vw, var(--ss-space-xl)); border: 1px solid var(--ss-color-border); border-radius: var(--ss-radius-xl); background: var(--ss-color-surface); box-shadow: var(--ss-shadow-md); }

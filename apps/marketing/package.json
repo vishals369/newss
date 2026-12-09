@@ -1,0 +1,25 @@
+{
+  "name": "@spalonsoft/marketing",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun build/build.ts",
+    "build:fast": "bun build/build.ts --skip-og",
+    "mocks": "bun build/render-mocks.ts",
+    "serve": "bun build/serve.ts",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@spalonsoft/ui": "workspace:*"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.2",
+    "@spalonsoft/contracts": "workspace:*",
+    "msw": "3.0.9",
+    "pino": "10.4.0",
+    "pino-pretty": "13.2.0",
+    "sharp": "0.35.6"
+  }
+}

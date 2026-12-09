@@ -1,0 +1,61 @@
+.card {
+  container-type: inline-size;
+  display: grid;
+  gap: var(--ss-space-sm);
+  align-content: start;
+  padding: var(--ss-space-lg);
+  border: 1px solid var(--ss-color-border);
+  border-radius: var(--ss-radius-lg);
+  background: var(--ss-color-surface);
+  color: var(--ss-color-text);
+  & p { color: var(--ss-color-text-muted); }
+}
+.card--link {
+  position: relative;
+  text-decoration: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, translate 0.15s ease;
+  &:hover { border-color: var(--ss-color-border-strong); box-shadow: var(--ss-shadow-md); translate: 0 -2px; }
+  & .card__more { color: var(--ss-color-link); font-weight: 650; }
+}
+.card__icon {
+  display: grid;
+  place-items: center;
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+  border-radius: var(--ss-radius-md);
+  background: var(--ss-color-action-subtle);
+  color: var(--ss-color-on-action-subtle);
+  & svg { inline-size: 1.4rem; block-size: 1.4rem; }
+}
+.card h3 { font-size: var(--ss-font-size-h4); }
+.card ul { padding-inline-start: 1.1em; color: var(--ss-color-text-muted); display: grid; gap: 0.25rem; }
+
+/* Wide cards lay out icon beside text (container query). */
+@container (inline-size >= 30rem) {
+  .card__body { display: grid; grid-template-columns: auto 1fr; gap: var(--ss-space-md); align-items: start; }
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: var(--ss-color-accent-subtle);
+  color: var(--ss-color-on-accent-subtle);
+  font-size: var(--ss-font-size-xs);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.badge--brand { background: var(--ss-color-action-subtle); color: var(--ss-color-on-action-subtle); }
+
+.checklist { list-style: none; padding: 0; display: grid; gap: var(--ss-space-xs); }
+.checklist li { display: grid; grid-template-columns: 1.25rem 1fr; gap: var(--ss-space-xs); }
+.checklist li::before {
+  content: '';
+  justify-self: center;
+  inline-size: 0.45rem;
+  block-size: 0.8rem;
+  margin-block-start: 0.3rem;
+  border: solid var(--ss-color-success);
+  border-width: 0 0.18rem 0.18rem 0;
+  rotate: 45deg;
+}

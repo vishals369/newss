@@ -1,0 +1,55 @@
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container site-header__bar">
+    <a class="brand" href="/" aria-label="SpalonSoft home">
+      <img src="{{asset:/assets/brand/logo.svg}}" alt="" width="32" height="32">
+      <span>SpalonSoft</span>
+    </a>
+    <nav class="primary-nav" aria-label="Main">
+      <ul>
+        <li><button class="nav-link" type="button" popovertarget="menu-features" data-section="/features/">Features <svg class="chevron" aria-hidden="true" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></li>
+        <li><button class="nav-link" type="button" popovertarget="menu-solutions" data-section="/solutions/">Solutions <svg class="chevron" aria-hidden="true" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></li>
+        <li><a class="nav-link" href="/pricing/">Pricing</a></li>
+        <li><a class="nav-link" href="/global/">Global</a></li>
+        <li><a class="nav-link" href="/security/">Security</a></li>
+        <li><button class="nav-link" type="button" popovertarget="menu-resources" data-section="/blog/ /help/ /integrations/ /about/">Resources <svg class="chevron" aria-hidden="true" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></li>
+      </ul>
+    </nav>
+    <div class="header-actions cluster">
+      <a class="btn btn--ghost btn--sm" href="/contact/">Book a demo</a>
+      <a class="btn btn--sm" href="/start-trial/">Start free trial</a>
+    </div>
+    <button class="btn btn--ghost btn--sm menu-toggle" type="button" popovertarget="mobile-menu">Menu</button>
+  </div>
+  <div id="menu-features" class="mega" popover>
+    <div class="container">
+      <p class="eyebrow">Features</p>
+      <!-- @mega-features -->
+      <p class="mega__footer"><a href="/features/">See all features</a></p>
+    </div>
+  </div>
+  <div id="menu-solutions" class="mega" popover>
+    <div class="container">
+      <p class="eyebrow">Solutions</p>
+      <!-- @mega-solutions -->
+      <p class="mega__footer"><a href="/solutions/">See all solutions</a></p>
+    </div>
+  </div>
+  <div id="menu-resources" class="mega" popover>
+    <div class="container">
+      <p class="eyebrow">Resources</p>
+      <!-- @mega-resources -->
+    </div>
+  </div>
+  <div id="mobile-menu" class="mobile-menu" popover>
+    <div class="container">
+      <nav aria-label="Mobile">
+        <!-- @mobile-nav -->
+      </nav>
+      <div class="mobile-menu__actions">
+        <a class="btn btn--block" href="/start-trial/">Start free trial</a>
+        <a class="btn btn--secondary btn--block" href="/contact/">Book a demo</a>
+      </div>
+    </div>
+  </div>
+</header>

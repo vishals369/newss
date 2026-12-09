@@ -1,0 +1,22 @@
+/* SpalonSoft marketing site. Layer order is declared once, here. */
+@layer reset, tokens, base, layout, components, utilities;
+
+@import './generated/tokens.css';
+@import './reset.css' layer(reset);
+@import './base.css' layer(base);
+@import './layout.css' layer(layout);
+@import './components/buttons.css' layer(components);
+@import './components/header.css' layer(components);
+@import './components/hero.css' layer(components);
+@import './components/cards.css' layer(components);
+@import './components/sections.css' layer(components);
+@import './components/compare.css' layer(components);
+@import './components/faq.css' layer(components);
+@import './components/pricing.css' layer(components);
+@import './components/roi.css' layer(components);
+@import './components/forms.css' layer(components);
+@import './components/consent.css' layer(components);
+@import './components/prose.css' layer(components);
+@import './components/footer.css' layer(components);
+@import './components/placeholder.css' layer(components);
+@import './utilities.css' layer(utilities);

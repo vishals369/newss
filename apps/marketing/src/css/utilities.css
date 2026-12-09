@@ -1,0 +1,7 @@
+.text-muted { color: var(--ss-color-text-muted); }
+.text-center { text-align: center; }
+.lead { font-size: var(--ss-font-size-xl); color: var(--ss-color-text-muted); }
+.mt-lg { margin-block-start: var(--ss-space-lg); }
+.mt-xl { margin-block-start: var(--ss-space-xl); }
+.small { font-size: var(--ss-font-size-sm); }
+.h3 { font-size: var(--ss-font-size-h3); }

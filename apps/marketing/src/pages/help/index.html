@@ -1,0 +1,46 @@
+<script type="application/json" data-page>
+{
+  "path": "/help/",
+  "title": "Help centre",
+  "description": "Get help with SpalonSoft: setup guides, answers to common questions and ways to contact support.",
+  "label": "Help centre",
+  "eyebrow": "Help",
+  "priority": 0.6,
+  "breadcrumbs": [{ "name": "Home", "path": "/" }, { "name": "Help centre", "path": "/help/" }]
+}
+</script>
+<section class="hero hero--page">
+  <div class="container hero__inner">
+    <div class="hero__copy">
+      <!-- @breadcrumbs -->
+      <p class="eyebrow">Help centre</p>
+      <h1>How can we help?</h1>
+      <p class="hero__lead">Guides for owners, managers, front desk and staff, plus answers for your clients.</p>
+      <form class="cluster" role="search" action="/help/" method="get" data-placeholder="help search (connect to your help-centre tool)">
+        <label for="help-q" class="visually-hidden">Search help articles</label>
+        <input id="help-q" name="q" type="search" placeholder="Search help articles" class="field-input">
+        <button class="btn" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</section>
+<section class="section" aria-labelledby="topics-title">
+  <div class="container">
+    <h2 id="topics-title" class="visually-hidden">Help topics</h2>
+    <div class="grid">
+      <article class="card"><span class="card__icon"><!-- @icon spark --></span><h3>Getting started</h3><p>Set up your business, branches, services, staff and payment provider.</p></article>
+      <article class="card"><span class="card__icon"><!-- @icon calendar --></span><h3>Calendar and bookings</h3><p>Booking rules, deposits, reminders and the waitlist.</p></article>
+      <article class="card"><span class="card__icon"><!-- @icon pos --></span><h3>Checkout and payments</h3><p>Taking payments, refunds, tax and day close.</p></article>
+      <article class="card"><span class="card__icon"><!-- @icon clients --></span><h3>Clients and marketing</h3><p>Profiles, forms, consents, campaigns and loyalty.</p></article>
+      <article class="card"><span class="card__icon"><!-- @icon chart --></span><h3>Reports</h3><p>Understanding your numbers and scheduling reports.</p></article>
+      <article class="card"><span class="card__icon"><!-- @icon phone --></span><h3>For your clients</h3><p>Booking, paying and managing their account in your app.</p></article>
+    </div>
+    <p class="mt-xl" data-placeholder="help-centre links">Link each topic to your help-centre articles once they are published.</p>
+  </div>
+</section>
+<section class="section section--tint" aria-labelledby="support-title">
+  <div class="container container--narrow stack">
+    <h2 id="support-title">Still need help?</h2>
+    <p>Customers can contact support from inside the app. Everyone else can email <a href="mailto:support@spalonsoft.com">support@spalonsoft.com</a>.</p>
+  </div>
+</section>

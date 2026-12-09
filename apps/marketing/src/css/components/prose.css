@@ -1,0 +1,8 @@
+.prose { max-inline-size: 46rem; display: grid; gap: var(--ss-space-md); }
+.prose h2 { margin-block-start: var(--ss-space-lg); }
+.prose h3 { margin-block-start: var(--ss-space-sm); }
+.prose ul, .prose ol { padding-inline-start: 1.25em; display: grid; gap: 0.35rem; }
+.prose blockquote { padding-inline-start: var(--ss-space-md); border-inline-start: 4px solid var(--ss-color-accent); color: var(--ss-color-text-muted); }
+.prose table { inline-size: 100%; }
+.article-meta { color: var(--ss-color-text-muted); font-size: var(--ss-font-size-sm); }
+.toc { padding: var(--ss-space-md) var(--ss-space-lg); border-radius: var(--ss-radius-md); background: var(--ss-color-surface-2); & ol { padding-inline-start: 1.2em; } }

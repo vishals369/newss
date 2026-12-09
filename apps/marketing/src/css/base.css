@@ -1,0 +1,70 @@
+@view-transition { navigation: auto; }
+
+html {
+  font-family: var(--ss-font-family);
+  font-size: 100%;
+  line-height: var(--ss-line-height-body);
+  color: var(--ss-color-text);
+  background: var(--ss-color-bg);
+  scroll-padding-block-start: 6rem;
+  accent-color: var(--ss-color-action);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+body { display: flex; flex-direction: column; }
+main { flex: 1; }
+
+h1, h2, h3, h4 {
+  font-family: var(--ss-font-family-heading);
+  font-weight: 600;
+  line-height: var(--ss-line-height-heading);
+  letter-spacing: -0.01em;
+}
+h1 { font-size: var(--ss-font-size-h1); line-height: var(--ss-line-height-tight); }
+h2 { font-size: var(--ss-font-size-h2); }
+h3 { font-size: var(--ss-font-size-h3); }
+h4 { font-size: var(--ss-font-size-h4); }
+
+a { color: var(--ss-color-link); text-underline-offset: 0.18em; text-decoration-thickness: 0.06em; }
+a:hover { text-decoration-thickness: 0.12em; }
+
+:focus-visible {
+  outline: 3px solid var(--ss-color-focus);
+  outline-offset: 3px;
+  border-radius: var(--ss-radius-xs);
+}
+
+::selection { background: var(--ss-color-action-subtle); color: var(--ss-color-on-action-subtle); }
+
+code, kbd { font-family: var(--ss-font-family-mono); font-size: 0.92em; }
+
+.skip-link {
+  position: absolute;
+  inset-inline-start: var(--ss-space-md);
+  inset-block-start: -10rem;
+  z-index: 100;
+  padding: var(--ss-space-sm) var(--ss-space-md);
+  background: var(--ss-color-action);
+  color: var(--ss-color-on-action);
+  border-radius: var(--ss-radius-sm);
+  font-weight: 600;
+  &:focus { inset-block-start: var(--ss-space-md); }
+}
+
+.visually-hidden {
+  position: absolute !important;
+  inline-size: 1px; block-size: 1px;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}

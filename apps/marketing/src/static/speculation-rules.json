@@ -1,0 +1,8 @@
+{
+  "prefetch": [
+    { "where": { "and": [{ "href_matches": "/*" }, { "not": { "selector_matches": "[rel~=nofollow], [data-no-prefetch]" } }] }, "eagerness": "moderate" }
+  ],
+  "prerender": [
+    { "where": { "selector_matches": ".primary-nav a, .btn" }, "eagerness": "conservative" }
+  ]
+}

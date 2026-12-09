@@ -1,0 +1,13 @@
+{
+  "name": "@spalonsoft/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@spalonsoft/contracts": "workspace:*",
+    "fastify": "5.12.8",
+    "pino": "10.4.0",
+    "redis": "6.4.0",
+    "zod": "4.6.7"
+  }
+}

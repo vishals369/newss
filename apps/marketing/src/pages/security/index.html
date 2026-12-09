@@ -1,0 +1,64 @@
+<script type="application/json" data-page>
+{
+  "path": "/security/",
+  "title": "Security and compliance: GDPR, DPDP and data protection",
+  "description": "How SpalonSoft protects your data: database-level tenant isolation, encryption, audit trails, GDPR and India DPDP Act tooling, backups and uptime.",
+  "label": "Security & compliance",
+  "eyebrow": "Security",
+  "priority": 0.8,
+  "breadcrumbs": [{ "name": "Home", "path": "/" }, { "name": "Security & compliance", "path": "/security/" }]
+}
+</script>
+<section class="hero hero--page">
+  <div class="container hero__inner">
+    <div class="hero__copy">
+      <!-- @breadcrumbs -->
+      <p class="eyebrow">Security &amp; compliance</p>
+      <h1>Your clients trust you with their data. We take that seriously.</h1>
+      <p class="hero__lead">Security is designed into SpalonSoft from the database up, with privacy tools that help you meet GDPR, the UK GDPR and India’s Digital Personal Data Protection Act.</p>
+    </div>
+  </div>
+</section>
+<section class="section" aria-labelledby="protect-title">
+  <div class="container">
+    <div class="section-head"><h2 id="protect-title">Data protection</h2></div>
+    <div class="grid grid--wide">
+      <article class="card"><span class="card__icon"><!-- @icon lock --></span><h3>Isolation in the database</h3><p>Every business’s data is separated by PostgreSQL row-level security, enforced by the database itself as well as by the application.</p></article>
+      <article class="card"><span class="card__icon"><!-- @icon shield --></span><h3>Encryption</h3><p>TLS everywhere with HSTS. Health answers, allergies and treatment notes are encrypted at field level with per-business keys, and backups are encrypted.</p></article>
+      <article class="card"><span class="card__icon"><!-- @icon book --></span><h3>Audit trail</h3><p>An append-only log records who changed what, when and from where, without storing personal values in the log.</p></article>
+      <article class="card"><span class="card__icon"><!-- @icon card --></span><h3>No card data on our servers</h3><p>Payments use the provider’s hosted checkout or fields, so card numbers never reach SpalonSoft.</p></article>
+      <article class="card"><span class="card__icon"><!-- @icon staff --></span><h3>Least privilege</h3><p>Role-based permissions per branch, time-limited support access that needs a reason, and every support action audited.</p></article>
+      <article class="card"><span class="card__icon"><!-- @icon spark --></span><h3>Security standard</h3><p>We build to OWASP ASVS level 2 and use a strict content security policy on our sites.</p></article>
+    </div>
+  </div>
+</section>
+<section class="section section--tint" aria-labelledby="privacy-title">
+  <div class="container split">
+    <div class="stack">
+      <h2 id="privacy-title">Privacy tools for you and your clients</h2>
+      <p class="text-muted">You are the data controller for your clients and SpalonSoft acts as your processor. Our <a href="/legal/dpa/">data processing agreement</a> and <a href="/legal/sub-processors/">sub-processor list</a> are accepted during onboarding.</p>
+    </div>
+    <ul class="checklist">
+      <li>Consent records per purpose with time, source and wording</li>
+      <li>Clients can export or request deletion of their data from the booking app</li>
+      <li>30-day response timers for data requests on the Action Board</li>
+      <li>Erasure that keeps tax records for the legal period with personal fields removed</li>
+      <li>Retention rules per data type, enforced automatically</li>
+      <li>A breach register and 72-hour notification workflow</li>
+    </ul>
+  </div>
+</section>
+<section class="section" aria-labelledby="ops-title">
+  <div class="container">
+    <div class="section-head"><h2 id="ops-title">Reliability</h2></div>
+    <dl class="kv">
+      <dt>Uptime target</dt><dd data-placeholder="uptime commitment">State your uptime target or SLA here once it is agreed.</dd>
+      <dt>Status page</dt><dd data-placeholder="status page URL">Link to your public status page.</dd>
+      <dt>Backups</dt><dd>Continuous database backups with point-in-time recovery, tested restores.</dd>
+      <dt>Data location</dt><dd data-placeholder="hosting region">State the country and data centre where customer data is hosted.</dd>
+      <dt>Certifications</dt><dd data-placeholder="certifications">List only certifications you hold, with dates.</dd>
+      <dt>Report a vulnerability</dt><dd><a href="mailto:security@spalonsoft.com">security@spalonsoft.com</a></dd>
+    </dl>
+  </div>
+</section>
+<!-- @include cta-band -->

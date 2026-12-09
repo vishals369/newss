@@ -1,0 +1,34 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="mock.css"><style>
+.body { display: grid; grid-template-columns: 1fr 300px; gap: 14px; padding: 14px; }
+.items { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; align-content: start; }
+.item { padding: 12px; } .item b { display: block; font-size: 13px; margin-bottom: 4px; } .item .price { font-weight: 700; color: var(--ss-color-link); }
+.tabs { grid-column: 1 / -1; display: flex; gap: 6px; }
+.ticket { padding: 14px; display: grid; gap: 8px; align-content: start; }
+.row { display: flex; justify-content: space-between; } .row.sm { font-size: 11.5px; color: var(--ss-color-text-muted); }
+hr { border: 0; border-top: 1px solid var(--ss-color-border); }
+.total { font-size: 18px; font-weight: 700; }
+.pay { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.pay span { padding: 8px; text-align: center; border-radius: 8px; border: 1px solid var(--ss-color-border); font-weight: 600; font-size: 12px; }
+.pay span.on { background: var(--ss-color-action-subtle); border-color: var(--ss-color-action); color: var(--ss-color-on-action-subtle); }
+.btn { padding: 10px; border-radius: 99px; text-align: center; background: var(--ss-color-action); color: var(--ss-color-on-action); font-weight: 700; }
+</style></head><body><div class="app"><div class="rail"><span class="logo"></span><i></i><i class="on"></i><i></i><i></i><i></i></div>
+<div class="main"><div class="top"><h1>Checkout</h1><span class="pill">Ticket #IND-2026-00418</span><span class="sp"></span><span class="pill">Register open</span></div>
+<div class="body"><div class="items">
+<div class="tabs"><span class="pill brand">Services</span><span class="pill">Retail</span><span class="pill">Packages</span><span class="pill">Memberships</span><span class="pill">Gift cards</span></div>
+<div class="card item"><b>Root colour</b><span class="muted">60 min</span><div class="price">₹2,800</div></div>
+<div class="card item"><b>Balayage</b><span class="muted">150 min</span><div class="price">₹7,500</div></div>
+<div class="card item"><b>Blow-dry</b><span class="muted">30 min</span><div class="price">₹900</div></div>
+<div class="card item"><b>Signature facial</b><span class="muted">75 min</span><div class="price">₹3,200</div></div>
+<div class="card item"><b>Gel manicure</b><span class="muted">45 min</span><div class="price">₹1,200</div></div>
+<div class="card item"><b>Keratin</b><span class="muted">120 min</span><div class="price">₹6,000</div></div>
+</div>
+<div class="card ticket"><div class="row"><b>Meera K.</b><span class="pill">Gold member</span></div><hr>
+<div class="row"><span>Root colour · Anika</span><span>₹2,800</span></div>
+<div class="row"><span>Repair shampoo 250 ml</span><span>₹1,150</span></div>
+<div class="row sm"><span>Member discount 10%</span><span>−₹395</span></div><hr>
+<div class="row sm"><span>CGST 9%</span><span>₹320</span></div>
+<div class="row sm"><span>SGST 9%</span><span>₹320</span></div>
+<div class="row sm"><span>Tip · Anika</span><span>₹200</span></div><hr>
+<div class="row total"><span>Total</span><span>₹4,395</span></div>
+<div class="pay"><span class="on">UPI · ₹3,000</span><span class="on">Card · ₹1,395</span><span>Cash</span><span>Wallet</span></div>
+<div class="btn">Take payment</div></div></div></div></div></body></html>
