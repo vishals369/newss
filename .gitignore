@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.cache/
+apps/marketing/src/css/generated/
+apps/marketing/test-results/
+apps/marketing/playwright-report/
+*.log
+.env
+.env.*
